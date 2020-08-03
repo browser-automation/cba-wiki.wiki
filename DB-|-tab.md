@@ -1,0 +1,1 @@
+Contains id of the tab in the functions tab to be preselected when [options page](https://chrome-automation.com/options) is open.
