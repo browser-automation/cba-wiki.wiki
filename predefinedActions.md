@@ -5,4 +5,4 @@ Custom and predefined actions:
 | name   | type/value | Description                                                                                  |
 |--------|------------|----------------------------------------------------------------------------------------------|
 | `data` | *object*   | Custom [action data](https://github.com/browser-automation/cba-wiki/wiki/Collections#texts). |
-| `text` | *string*   | Name of the custom action                                                                    |
+| `text` | *string*   | Name of the predefined action                                                                |
