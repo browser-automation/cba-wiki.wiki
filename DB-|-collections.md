@@ -1,4 +1,4 @@
-Groups, containing project which contain actions.
+[Groups, containing project](https://chrome-automation.com/project) which contain [actions](https://chrome-automation.com/actions-grid).
 
 | name       | type/value  | Description             |
 |------------|-------------|-------------------------|
