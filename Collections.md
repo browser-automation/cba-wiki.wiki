@@ -1,5 +1,3 @@
-## collections
-
 Groups, containing project which contain actions.
 
 | name       | type/value  | Description             |
