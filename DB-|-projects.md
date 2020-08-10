@@ -21,18 +21,17 @@ Projects containing actions.
 
 #### actions
 
-Injectable actions as seen in [Actions table](https://chrome-automation.com/actions-grid). Learn more about [Various actions](https://chrome-automation.com/actions)
+Injectable actions as seen in [Actions table](https://chrome-automation.com/actions-grid). Learn more about [Various actions](https://chrome-automation.com/actions).
 
-| name    | type/value | Description                    |
-|---------|------------|--------------------------------|
-| `id`    | *string*   | Unique Identifier.             |
-| `texts` | *object*   | [action instructions](#texts). |
+| name     | type/value | Description                                                              |
+|----------|------------|--------------------------------------------------------------------------|
+| `id`     | *string*   | Unique Identifier.                                                       |
+| `type`   | *string*   | One of [injectable action types](https://chrome-automation.com/actions). |
+| `inputs` | *array*    | action's [arguments/inputs](#inputs).                                    |
 
-##### texts
+##### inputs
 
-Instructions for injectable action.
-| name    | type/value | Description                                                              |
-|---------|------------|--------------------------------------------------------------------------|
-| `data`  | *string*   | Query, code or redirection link.                                         |
-| `type`  | *string*   | One of [injectable action types](https://chrome-automation.com/actions). |
-| `value` | *string*   | New input value, timer amount.                                           |
+arguments/inputs used during the action execution.
+
+1. Query, code or redirection link.
+1. New input value, timer amount.
