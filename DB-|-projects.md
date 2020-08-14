@@ -33,5 +33,5 @@ Injectable actions as seen in [Actions table](https://chrome-automation.com/acti
 
 arguments/inputs used during the action execution.
 
-1. Query, code or redirection link.
-1. New input value, timer amount.
+1. Query, code, timer wait time or redirection link.
+1. New input value.
