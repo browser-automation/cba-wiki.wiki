@@ -1,0 +1,11 @@
+- Checkout `legacy` branch: `git checkout legacy`
+- Remove dist folder if exist: `rm -rf dist`
+- build project: `npm run build:webpack`
+- Load extension [as described in the README.md](https://github.com/browser-automation/cba#setting-up-development-environment)
+- Start adding data to CBA legacy version(ex.: Projects, Actions, Functions and etc.)
+- Checkout `master` branch: `git checkout master`
+- Remove dist folder: `rm -rf dist`
+- build project: `npm run build:webpack`
+- Reload the extension:
+  - Navigate to `chrome://extensions` page.
+  - Click reload icon next to the CBA item.
