@@ -9,3 +9,4 @@
 - Reload the extension:
   - Navigate to `chrome://extensions` page.
   - Click reload icon next to the CBA item.
+- Ensure that legacy project data are available in the updated version.
